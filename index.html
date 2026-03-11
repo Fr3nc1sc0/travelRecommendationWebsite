@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>TravelBloom</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- MENU ENCABEZADO -->
+     <div class="contenedor-header">
+        <header>
+            <div class="logo">
+                <a href="#">TravelBloom</a>
+            </div>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#inicio" onclick="seleccionar()">Home</a></li>
+                    <li><a href="#sobremi" onclick="seleccionar()">About Us</a></li>
+                    <li><a href="#contacto" onclick="seleccionar()">Contact Us</a></li>
+                    <div class="search-bar">
+                        <input id="search" type="text" placeholder="Enter a destination or keyword">
+                        <button id="btnSearch">🔍 Search</button>
+                        <button id="btnClear">Clear</button>
+                    </div>
+
+                </ul>
+            </nav>
+            <div class="nav-responsive" onclick="mostrarOcultarMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </header>
+     </div>
+    <!-- SECTION HOME -->
+     <section id="inicio" class="inicio">
+        <div class="contenido-banner">
+           
+            <h1>Explore Dream Destination</h1>
+            <h2>The Travel Recommendation App helps users explore popular travel destinations through an interactive and user friendly interface. It allows users to search for beaches, temples, countries, or specific country names to view related cities along with images and descriptions. The app dynamically fetches data from a structured JSON file to display relevant results. It provides a simple and efficient way to discover and plan travel destinations.</h2>
+            <div class="redes">
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                 <div id="results"></div>
+            </div>
+           
+        </div>
+        
+     </section>
+     <!-- SECTION ABOUT US-->
+      <section id="sobremi" class="sobremi">
+        <div class="contenido-seccion">
+            <h2>ABOUT US</h2>
+            <p><span>Welcome to Our Company! We are a team of passionate individuals dedicated to providing excellent services/products to our customers. Our mission is to provide the best experience for people traveling to different destinations around the world. Our values include integrity, innovation, customer satisfaction, and teamwork. We believe in putting our customers first and working together to achieve our goals.
+                Feel free to explore our website to learn more about what we offer!.</p>
+            <div class="fila">
+                
+                 <div class="col">
+                    <h3>Our Team</h3>
+                    
+                 </div>
+                 
+                  <div class="col">
+                    <h3>Interes</h3>
+                    <div class="contenedor-interes">
+                        <div class="intereses">
+                            <i class="fa-solid fa-user"></i>
+                            <span>CEO</span>
+                        </div>
+                        <div class="intereses">
+                            <i class="fa-solid fa-user"></i>
+                            <span>Team Lead</span>
+                        </div>
+                        <div class="intereses">
+                            <i class="fa-solid fa-user"></i>
+                            <span>Delivery Head</span>
+                        </div> 
+                    </div>
+                  </div>
+            </div>
+           
+        </div>
+      </section>
+         <!-- SECTION CONTACT -->
+          <section id="contacto" class="contacto">
+            <div class="contenido-seccion">
+                <h2>CONTACT US</h2>
+                <div class="fila">
+                    <!-- Formulario -->
+                    <div class="col">
+                        <h3>Name</h3>
+                        <input type="text" placeholder="Enter your name">
+                        <h3>Email</h3>
+                        <input type="text" placeholder="Enter your name">
+                        <h3>Message</h3>
+                        <textarea name="" id="" cols="30" rows="10" placeholder="Enter your message"></textarea>
+                        <button>
+                            Submit<i class="fa-solid fa-paper-plane"></i>
+                            <span class="overlay"></span>
+                        </button>
+                    </div>
+                    
+                </div>
+            </div>
+          </section>
+          <!-- FOOTER -->
+           <footer>
+            <a href="#inicio" class="arriba">
+                <i class="fa-solid fa-angles-up"></i>
+            </a>
+            <h4>Hecha con <i class="fa-solid fa-heart"></i> por @Francisco</h4>
+           </footer>
+           <script src="travel_recommendation.js"></script>
+
+</body>
+</html>
